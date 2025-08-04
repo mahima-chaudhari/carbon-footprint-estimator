@@ -1,0 +1,12 @@
+
+item_category,delivery_type,return_rate,items_ordered,carbon_emission
+Electronics,Express,15,5,65.5
+Clothing,Standard,5,10,18.0
+Groceries,Express,10,20,35.0
+Books,Standard,2,15,22.5
+Beauty,Express,12,8,20.0
+Electronics,Standard,5,4,28.0
+Clothing,Express,20,15,50.0
+Books,Express,8,12,33.0
+Groceries,Standard,0,25,24.0
+Beauty,Standard,5,10,12.5
